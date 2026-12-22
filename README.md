@@ -56,7 +56,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 ### A. Positive displacement of core
 
 <img width="1552" height="907" alt="image" src="https://github.com/user-attachments/assets/92bf5744-f22b-4455-a201-0919400412de" />
-<img width="1552" height="907" alt="image" src="https://github.com/user-attachments/assets/9eb287de-ffba-431a-a623-7e8f4d3d3abc" />
+
 
 
 
@@ -64,7 +64,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 <img width="1532" height="910" alt="image" src="https://github.com/user-attachments/assets/d9c39e0c-bab3-4c22-ab29-64a9c08ab723" />
 
-<img width="1532" height="910" alt="image" src="https://github.com/user-attachments/assets/5fe21361-70c7-4fd1-b741-715707462f63" />
+
 
 *[ Paste the Virtual Lab screenshot – negative displacement ]*
 
